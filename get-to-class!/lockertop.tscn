@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://veiur8srdh14"]
+
+[ext_resource type="Texture2D" uid="uid://drlbuqqo4ygpg" path="res://lockertop.png" id="1_6n3wv"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1230537163]
+texture_filter = 1
+position = Vector2(180, 186.99998)
+scale = Vector2(3.88, 3.92)
+texture = ExtResource("1_6n3wv")

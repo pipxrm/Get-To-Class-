@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ckrgeifav47rq"]
+
+[ext_resource type="PackedScene" uid="uid://dc0pn0yr82kbu" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cvikkxbvspg2y" path="res://hallway.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://veiur8srdh14" path="res://lockertop.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://lkhljugs53o3" path="res://doortop.tscn" id="4_7mycd"]
+
+[node name="Main" type="Node2D" unique_id=458560919]
+
+[node name="Player" parent="." unique_id=1871507617 instance=ExtResource("1_ig7tw")]
+z_index = 3
+position = Vector2(276, 213)
+scale = Vector2(0.615, 0.615)
+
+[node name="Sprite2D" parent="." unique_id=1354330672 instance=ExtResource("2_1bvp3")]
+z_index = -1
+position = Vector2(599.5, 381.75)
+scale = Vector2(0.746875, 0.8450001)
+
+[node name="Sprite2D2" parent="." unique_id=1230537163 instance=ExtResource("3_lquwl")]
+position = Vector2(1094, 122.75)
+scale = Vector2(5.28, 4.85)
+
+[node name="Sprite2D3" parent="." unique_id=1196212513 instance=ExtResource("4_7mycd")]
+position = Vector2(958.75, 121.562485)
+scale = Vector2(6.1900005, 6.2974997)

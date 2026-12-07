@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cvikkxbvspg2y"]
+
+[ext_resource type="Texture2D" uid="uid://deon7fyw1fpox" path="res://hallway.png" id="1_ue1jw"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1354330672]
+position = Vector2(576, 324.5)
+scale = Vector2(0.71999997, 0.7211112)
+texture = ExtResource("1_ue1jw")
