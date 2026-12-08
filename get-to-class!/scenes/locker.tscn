@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://veiur8srdh14"]
+
+[ext_resource type="Texture2D" uid="uid://drlbuqqo4ygpg" path="res://lockertop.png" id="1_46kxn"]
+[ext_resource type="Script" uid="uid://i1b6a48fmlnm" path="res://scripts/locker.gd" id="2_byg57"]
+
+[node name="Sprite2D2" type="Sprite2D" unique_id=1609784139]
+texture = ExtResource("1_46kxn")
+script = ExtResource("2_byg57")

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://ckrgeifav47rq"]
+
+[ext_resource type="PackedScene" uid="uid://dc0pn0yr82kbu" path="res://scenes/player.tscn" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cvikkxbvspg2y" path="res://scenes/hallway.tscn" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://0sx3l2mvps4m" path="res://scenes/bg.tscn" id="3_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://cgpwhc3ch7abl" path="res://scenes/spawner.tscn" id="4_jyhfs"]
+
+[node name="main" type="Node2D" unique_id=1697197492]
+
+[node name="bg" parent="." unique_id=2133649564 instance=ExtResource("3_tbgi4")]
+position = Vector2(799.0002, 120.000015)
+scale = Vector2(5, 5)
+
+[node name="player" parent="." unique_id=1176433457 instance=ExtResource("1_sugp2")]
+position = Vector2(178, 234)
+
+[node name="spawner" parent="." unique_id=1356615957 instance=ExtResource("4_jyhfs")]
+
+[node name="Timer" type="Timer" parent="spawner" unique_id=1546829923]
+one_shot = true
+
+[node name="Sprite2D" parent="." unique_id=1354330672 instance=ExtResource("2_jyhfs")]
+z_index = -5
+texture_filter = 1
+position = Vector2(577.99994, 331)
+
+[connection signal="timeout" from="spawner/Timer" to="spawner" method="_on_timer_timeout"]

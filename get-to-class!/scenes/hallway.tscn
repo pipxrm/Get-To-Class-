@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cvikkxbvspg2y"]
+
+[ext_resource type="Texture2D" uid="uid://culbtrlxhrsgv" path="res://New Piskel-1.png.png" id="1_h81ti"]
+[ext_resource type="Script" uid="uid://db0qidkhq61fv" path="res://scripts/hallway.gd" id="2_eacex"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1354330672]
+position = Vector2(578.3313, 331.32578)
+scale = Vector2(7.1583605, 7.19276)
+texture = ExtResource("1_h81ti")
+script = ExtResource("2_eacex")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://0sx3l2mvps4m"]
+
+[ext_resource type="Script" uid="uid://dwhnacwdxerhg" path="res://bg.gd" id="1_iq1of"]
+[ext_resource type="PackedScene" uid="uid://veiur8srdh14" path="res://scenes/locker.tscn" id="2_qd2e1"]
+[ext_resource type="PackedScene" uid="uid://lkhljugs53o3" path="res://scenes/door.tscn" id="3_5vsr6"]
+[ext_resource type="Script" uid="uid://i1b6a48fmlnm" path="res://scripts/locker.gd" id="3_w68nc"]
+[ext_resource type="Script" uid="uid://dghjojyoqf28u" path="res://scripts/door.gd" id="5_w68nc"]
+
+[node name="bg" type="Node2D" unique_id=2133649564]
+texture_filter = 1
+script = ExtResource("1_iq1of")
+
+[node name="Sprite2D2" parent="." unique_id=1609784139 instance=ExtResource("2_qd2e1")]
+script = ExtResource("3_w68nc")
+
+[node name="Sprite2D3" parent="." unique_id=2073710343 instance=ExtResource("3_5vsr6")]
+position = Vector2(-55, 1)
+script = ExtResource("5_w68nc")

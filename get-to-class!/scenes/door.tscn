@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://lkhljugs53o3"]
+
+[ext_resource type="Texture2D" uid="uid://osaf7vqplr45" path="res://door.png" id="1_2vf60"]
+[ext_resource type="Script" uid="uid://dghjojyoqf28u" path="res://scripts/door.gd" id="2_uvdjg"]
+
+[node name="Sprite2D3" type="Sprite2D" unique_id=2073710343]
+texture = ExtResource("1_2vf60")
+script = ExtResource("2_uvdjg")

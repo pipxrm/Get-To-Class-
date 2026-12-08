@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dc0pn0yr82kbu"]
+
+[ext_resource type="Texture2D" uid="uid://dhdsbjalvej71" path="res://player frames/Screenshot 2026-12-07 162847.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://d0o5emxiwtx5f" path="res://scripts/player.gd" id="1_onrkg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vyb7"]
+atlas = ExtResource("1_4flbx")
+region = Rect2(0, 0, 265, 316)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
+atlas = ExtResource("1_4flbx")
+region = Rect2(265, 0, 265, 316)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhqgy"]
+atlas = ExtResource("1_4flbx")
+region = Rect2(530, 0, 265, 316)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqkch"]
+atlas = ExtResource("1_4flbx")
+region = Rect2(795, 0, 265, 316)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4uxux"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vyb7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2els")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhqgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dqkch")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="player" type="CharacterBody2D" unique_id=1176433457]
+script = ExtResource("1_onrkg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1654851420]
+sprite_frames = SubResource("SpriteFrames_4uxux")
+animation = &"walk"
+frame_progress = 0.60594594
